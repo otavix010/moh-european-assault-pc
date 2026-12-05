@@ -10,5 +10,17 @@
   "elf_sha1": [
     "796d2769e4fdeaf8aa8e3b9d0414b0b3656dc9eb"
   ],
-  "versao": "europeia, SLES-53332"
+  "versao": "europeia, SLES-53332",
+  "ambiente": {
+    "PS2X_VU1_NATIVO": "1",
+    "PS2X_GS_THREAD": "1",
+    "PS2X_MTVU": "0",
+    "PS2X_GS_FILA": "65536",
+    "PS2X_MTVU_FILA": "2048",
+    "PS2X_GS_THREADS": "4",
+    "PS2X_GS_GIRO": "0",
+    "PS2X_RELOGIO_REAL": "1",
+    "PS2X_ESTADOS": "1",
+    "PS2X_VIF_CL0_ANTIGO": "1"
+  }
 }

@@ -3,6 +3,20 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 05/12/2026 · 0.1.6
+### pt
+- **Motor PS2 0.1.39** (antes 0.1.2): traz as correções e os recursos do motor desde a 0.1.2 e corrige o travamento ao entrar na fase. As rotações das animações saíam zeradas fora da linha principal do jogo (registrador vf0 do VU0), e a IA dos inimigos ficava num laço sem fim.
+- **Tela preta:** o jogo desempacota dados do VIF no modo CYCLE 0/0; o port liga a regra antiga desse modo no jogo.json (`PS2X_VIF_CL0_ANTIGO`), e a imagem aparece.
+- **Linux (beta):** o port pode ser gerado no Linux com `scripts/linux/gerar.sh --iso <a sua ISO>` e roda pelo Proton com `jogar.sh`. O gerador do Linux agora aceita o executável numa subpasta do disco (o deste jogo fica em `MOH4/`).
+### en
+- **PS2 engine 0.1.39** (was 0.1.2): brings the engine fixes and features since 0.1.2 and fixes the freeze when entering the level. Animation rotations came out zeroed outside the game's main thread (VU0 vf0 register), and the enemy AI got stuck in an endless loop.
+- **Black screen:** the game unpacks VIF data in CYCLE 0/0 mode; the port turns on the old rule for that mode in jogo.json (`PS2X_VIF_CL0_ANTIGO`), and the picture shows up.
+- **Linux (beta):** the port can be generated on Linux with `scripts/linux/gerar.sh --iso <your ISO>` and runs through Proton with `jogar.sh`. The Linux generator now accepts the executable in a subfolder of the disc (this game's is in `MOH4/`).
+### es
+- **Motor PS2 0.1.39** (antes 0.1.2): trae las correcciones y funciones del motor desde la 0.1.2 y corrige el congelamiento al entrar en la fase. Las rotaciones de las animaciones salían en cero fuera del hilo principal del juego (registro vf0 del VU0), y la IA de los enemigos quedaba en un bucle sin fin.
+- **Pantalla negra:** el juego desempaqueta datos del VIF en el modo CYCLE 0/0; el port activa la regla antigua de ese modo en el jogo.json (`PS2X_VIF_CL0_ANTIGO`), y la imagen aparece.
+- **Linux (beta):** el port se puede generar en Linux con `scripts/linux/gerar.sh --iso <tu ISO>` y se ejecuta con Proton mediante `jogar.sh`. El generador de Linux ahora acepta el ejecutable en una subcarpeta del disco (el de este juego está en `MOH4/`).
+
 ## 02/12/2026 · 0.1.5
 ### pt
 - **Pasta no lugar da ISO:** se você escolher uma pasta, o gerador usa a .iso que estiver nela (até 2 níveis abaixo, como o launcher). Sem nenhuma, ele diz o que achou na pasta (ISO compactada, imagem em outro formato, arquivos extraídos do disco, imagem incompleta ou pasta vazia), em português, inglês e espanhol, em vez de um erro genérico.
