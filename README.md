@@ -39,7 +39,7 @@ Como o código do jogo não pode ser distribuído, **o seu PC gera e compila a p
 
 ## Estado atual: em desenvolvimento
 
-Começando: inicia, carrega os módulos do IOP e passa pela inicialização do CD, mas ainda não mostra imagem: trava ao carregar os primeiros dados do disco. Por enquanto, só para testes.
+Jogável nos nossos testes com o motor 0.1.39: passa pelos menus e entra na primeira fase com imagem e som, e o save state salva e carrega. Ainda em desenvolvimento: não jogamos a campanha inteira e o desempenho ainda não foi medido.
 
 ## Plataformas
 
@@ -69,7 +69,7 @@ FPS de jogo, no motor publicado, sem a resolução interna (1x). **Só colocamos
 
 ## Problemas conhecidos
 
-- No motor publicado, o jogo pode **ficar sem imagem ou cair logo no início**. Está em correção; ainda não foi confirmado no motor novo.
+- Nas versões anteriores do port, o jogo **ficava sem imagem** (tela preta) e **travava ao entrar na fase**. Os dois problemas foram corrigidos nesta versão (motor 0.1.39 e `jogo.json`); se ainda acontecer com você, use "Reportar problema" no launcher.
 - Esta é a **versão europeia (PAL)** apenas (SLES-53332); outras regiões e versões são recusadas pelo gerador, com o motivo.
 
 ## Como gerar
@@ -127,7 +127,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 ## English summary
 
-A **native PC port** of *Medal of Honor: European Assault* (PlayStation 2, 2005) made by **static recompilation** with the project's own PS2 engine. **Work in progress.**
+A **native PC port** of *Medal of Honor: European Assault* (PlayStation 2, 2005) made by **static recompilation** with the project's own PS2 engine. **Work in progress**, playable in our tests with engine 0.1.39 (menus, first level, save states).
 
 **Platforms:** Windows 10/11 only for now (Linux is not supported yet; only the *God of War: Ascension* port has a Linux beta). Performance is listed only where we measured it (see the table above); machines not listed are not measured yet. **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
 
