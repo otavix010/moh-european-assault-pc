@@ -4,6 +4,7 @@
   "elf": "MOH4\\MOH4RDVD.ELF",
   "cd_root": "",
   "exe": "moh-ea.exe",
+  "icone_capa": "https://otavix-launcher.otavix-launcher-servidor.workers.dev/v1/arquivos/arte/moh-european-assault/capa.png",
   "iso_sha1": [
     "e083514fd73581daf2ccfecafaf59866964a14af"
   ],
