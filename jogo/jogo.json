@@ -6,12 +6,13 @@
   "exe": "moh-ea.exe",
   "icone_capa": "https://otavix-launcher.otavix-launcher-servidor.workers.dev/v1/arquivos/arte/moh-european-assault/capa.png",
   "iso_sha1": [
-    "e083514fd73581daf2ccfecafaf59866964a14af"
+    "e083514fd73581daf2ccfecafaf59866964a14af",
+    "bc5d4d545effcde7252df964d4c6f3e9c7c6ff63"
   ],
   "elf_sha1": [
     "796d2769e4fdeaf8aa8e3b9d0414b0b3656dc9eb"
   ],
-  "versao": "europeia, SLES-53332",
+  "versao": "europeia (SLES-53332) ou americana (SLUS-21199)",
   "ambiente": {
     "PS2X_VU1_NATIVO": "1",
     "PS2X_GS_THREAD": "1",
