@@ -3,6 +3,20 @@
 O Otavix Launcher mostra este arquivo na página "Novidades" do jogo. Cada atualização tem um título
 "## <data> · <versão>" e o texto em português (### pt), inglês (### en) e espanhol (### es). As mais novas ficam em cima.
 
+## 06/12/2026 · 0.1.7
+### pt
+- **Etapa 6 (compilar) sem parecer travada:** os pedaços grandes do jogo levam de 5 a 30 minutos cada para compilar, e nesse tempo o log ficava parado na mesma linha. Agora, a cada minuto sem novidade, o gerador escreve "ainda compilando (N min; [x/y] prontos)", e é essa a linha que o launcher mostra.
+- **Ícone do jogo:** o executável ganha o ícone da capa do jogo (do servidor do launcher, a mesma imagem da página do jogo).
+- **ISO americana:** a versão americana (SLUS-21199, também a Greatest Hits) tem o mesmo executável do jogo e agora é reconhecida como cópia testada, sem o aviso "a ISO não é a cópia testada".
+### en
+- **Step 6 (build) no longer looks stuck:** the big parts of the game take 5 to 30 minutes each to compile, and meanwhile the log stayed on the same line. Now, every minute without news, the generator writes "ainda compilando (N min; [x/y] prontos)" ("still compiling"), and that is the line the launcher shows.
+- **Game icon:** the executable gets the game cover as its icon (from the launcher server, the same image as the game page).
+- **US ISO:** the US release (SLUS-21199, Greatest Hits included) has the same game executable and is now recognized as a tested copy, without the "a ISO não é a cópia testada" (not the tested copy) warning.
+### es
+- **Paso 6 (compilar) sin parecer colgado:** las partes grandes del juego tardan de 5 a 30 minutos cada una en compilar, y mientras tanto el log se quedaba en la misma línea. Ahora, cada minuto sin novedades, el generador escribe "ainda compilando (N min; [x/y] prontos)" ("todavía compilando"), y esa es la línea que muestra el launcher.
+- **Icono del juego:** el ejecutable recibe la portada del juego como icono (del servidor del launcher, la misma imagen de la página del juego).
+- **ISO estadounidense:** la versión estadounidense (SLUS-21199, también la Greatest Hits) tiene el mismo ejecutable del juego y ahora se reconoce como copia probada, sin el aviso "a ISO não é a cópia testada" (no es la copia probada).
+
 ## 05/12/2026 · 0.1.6
 ### pt
 - **Motor PS2 0.1.39** (antes 0.1.2): traz as correções e os recursos do motor desde a 0.1.2 e corrige o travamento ao entrar na fase. As rotações das animações saíam zeradas fora da linha principal do jogo (registrador vf0 do VU0), e a IA dos inimigos ficava num laço sem fim.
